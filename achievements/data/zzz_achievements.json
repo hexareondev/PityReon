@@ -4,10 +4,10 @@
   "game_title": "Zenless Zone Zero",
   "lang": "ru",
   "source": "stardb.gg",
-  "generated_at": "2026-11-18T11:46:33Z",
+  "generated_at": "2026-11-25T12:59:20Z",
   "currency": "polychrome",
-  "total": 987,
-  "total_reward": 7295,
+  "total": 988,
+  "total_reward": 7300,
   "series": [
     {
       "id": 1004,
@@ -112,7 +112,7 @@
     {
       "id": 4006,
       "name": "Розкелифер",
-      "count": 34
+      "count": 35
     },
     {
       "id": 1,
@@ -10831,7 +10831,7 @@
       "id": 4006032,
       "series_id": 4006,
       "name": "Умнейшие мозги...",
-      "description": "Выполните все заказы Кроу и Хромоножки в событии «Приключения \"Хромой вороны\"».",
+      "description": "Выполните все заказы Кроу и Хромоножки в задании «Тайна в подлунном тумане».",
       "reward": 5,
       "hidden": false,
       "version": "3.3",
@@ -10859,6 +10859,17 @@
       "reward": 5,
       "hidden": true,
       "version": "3.3",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4006035,
+      "series_id": 4006,
+      "name": "«Элементарно, Хромоножка»",
+      "description": "Выполните все заказы Кроу и Хромоножки в задании «Досье \"Вороны\"».",
+      "reward": 5,
+      "hidden": false,
       "gacha": false,
       "missable": false,
       "impossible": false
