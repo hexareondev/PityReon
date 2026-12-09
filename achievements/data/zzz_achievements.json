@@ -4,20 +4,20 @@
   "game_title": "Zenless Zone Zero",
   "lang": "ru",
   "source": "stardb.gg",
-  "generated_at": "2026-11-25T12:59:20Z",
+  "generated_at": "2026-12-09T16:49:42Z",
   "currency": "polychrome",
-  "total": 988,
-  "total_reward": 7300,
+  "total": 1018,
+  "total_reward": 7490,
   "series": [
     {
       "id": 1004,
       "name": "Доверие агентов",
-      "count": 78
+      "count": 83
     },
     {
       "id": 1005,
       "name": "Хроника Фаэтона",
-      "count": 39
+      "count": 40
     },
     {
       "id": 1006,
@@ -32,12 +32,12 @@
     {
       "id": 1008,
       "name": "Время случайностей",
-      "count": 73
+      "count": 77
     },
     {
       "id": 1009,
       "name": "Пусть клавиши плавятся",
-      "count": 27
+      "count": 28
     },
     {
       "id": 2001,
@@ -52,7 +52,7 @@
     {
       "id": 2003,
       "name": "Враждебные цели",
-      "count": 29
+      "count": 32
     },
     {
       "id": 2004,
@@ -67,7 +67,7 @@
     {
       "id": 2006,
       "name": "Энигма лабиринта",
-      "count": 28
+      "count": 36
     },
     {
       "id": 3001,
@@ -82,7 +82,7 @@
     {
       "id": 3003,
       "name": "Исследования в режиме разведки",
-      "count": 54
+      "count": 56
     },
     {
       "id": 4001,
@@ -107,12 +107,12 @@
     {
       "id": 4005,
       "name": "Тронный район",
-      "count": 8
+      "count": 9
     },
     {
       "id": 4006,
       "name": "Розкелифер",
-      "count": 35
+      "count": 40
     },
     {
       "id": 1,
@@ -1144,6 +1144,66 @@
       "impossible": false
     },
     {
+      "id": 1004080,
+      "series_id": 1004,
+      "name": "Настоящая Эльдреда",
+      "description": "Доверие Эльдреды к прокси должно достичь 4 ур.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1004081,
+      "series_id": 1004,
+      "name": "Так точно, госпожа Линдверна!",
+      "description": "Доверие Линдверны к прокси должно достичь 4 ур.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1004082,
+      "series_id": 1004,
+      "name": "Молодчина, Драцена!",
+      "description": "Доверие Драцены к прокси должно достичь 4 ур.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1004083,
+      "series_id": 1004,
+      "name": "Ритмы из галактики",
+      "description": "Договоритесь о сотрудничестве с Зарянкой.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1004084,
+      "series_id": 1004,
+      "name": "В компании Охотницы за Стелларонами",
+      "description": "Договоритесь о сотрудничестве с Кафкой.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
       "id": 1005001,
       "series_id": 1005,
       "name": "Жизнь начинающего прокси",
@@ -1649,6 +1709,18 @@
       "reward": 20,
       "hidden": true,
       "version": "3.3",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1005041,
+      "series_id": 1005,
+      "name": "Рассветная песнь летящего за солнцем",
+      "description": "Завершите хронику Фаэтона «За рассветом закат».",
+      "reward": 20,
+      "hidden": true,
+      "version": "3.4",
       "gacha": false,
       "missable": false,
       "impossible": false
@@ -2821,6 +2893,54 @@
       "impossible": false
     },
     {
+      "id": 1008074,
+      "series_id": 1008,
+      "name": "«Несуществующие звёзды»",
+      "description": "Выполните все сюжетные заказы в событии «Без места в титрах».",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1008075,
+      "series_id": 1008,
+      "name": "Шедевральная игра",
+      "description": "Пройдите уровень «Пересъёмка» режима «Свет и тени в кадре» на оценку S+ не менее 1 раза.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1008076,
+      "series_id": 1008,
+      "name": "Без дублёров",
+      "description": "Пройдите все уровни «Предпоказ» в сложном режиме на оценку S+.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1008077,
+      "series_id": 1008,
+      "name": "Лучший персонал площадки",
+      "description": "Обменяйте все награды в разделе «Закадровые сцены».",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
       "id": 1009001,
       "series_id": 1009,
       "name": "Выработка мастерства",
@@ -3154,6 +3274,18 @@
       "reward": 5,
       "hidden": false,
       "version": "3.2",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 1009028,
+      "series_id": 1009,
+      "name": "Вот такие дела, собачка",
+      "description": "Ответьте на пост в Интерноте «я уже с ищейкой в кино хожу».",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
       "gacha": false,
       "missable": false,
       "impossible": false
@@ -4751,6 +4883,18 @@
       "difficulty": "easy"
     },
     {
+      "id": 2003032,
+      "series_id": 2003,
+      "name": "Скрещённые клинки",
+      "description": "В бою с врагом «{0}» используйте помощь в защите и уничтожьте все Мечи Зиждителя.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
       "id": 2003031,
       "series_id": 2003,
       "name": "Заря не должна быть превыше всего",
@@ -4795,6 +4939,30 @@
       "reward": 5,
       "hidden": false,
       "version": "2.5",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2003034,
+      "series_id": 2003,
+      "name": "Шёпот духа не сработал",
+      "description": "В бою против врага {0} успешно отразите все четыре удара атаки «Шёпот духа» помощью в защите и контратакой после уклонения.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2003033,
+      "series_id": 2003,
+      "name": "Чужие вещи не трогать!",
+      "description": "Выбейте оружие из левой руки врага «{0}» помощью в защите.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
       "gacha": false,
       "missable": false,
       "impossible": false
@@ -6601,6 +6769,102 @@
       "impossible": false
     },
     {
+      "id": 2006029,
+      "series_id": 2006,
+      "name": "Таких банбу не бывает",
+      "description": "Получите все банбу-фигурки агентов.",
+      "reward": 10,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006030,
+      "series_id": 2006,
+      "name": "Цифровая золотая жила",
+      "description": "Повысьте уровень центра дешифровки до 4-го уровня.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006031,
+      "series_id": 2006,
+      "name": "Одна звезда розыска",
+      "description": "Успешно эвакуируйтесь из «Даркуотера» на уровне тревоги 1 или выше.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006032,
+      "series_id": 2006,
+      "name": "Ловкость рук",
+      "description": "Добудьте припасы из контейнеров в области, которая скоро подвергнется ЭМИ-блокаде.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006033,
+      "series_id": 2006,
+      "name": "Марафон по каверне",
+      "description": "Успешно пройдите через межзональный разлом 1 раз во время исследования в режиме ралли.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006034,
+      "series_id": 2006,
+      "name": "Откройте, ССК!",
+      "description": "Разрушьте какофонический барьер 1 раз с помощью навыка аберрации «Прорыв», чтобы открыть заблокированную дверь.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006035,
+      "series_id": 2006,
+      "name": "У тебя был шанс, псина",
+      "description": "Победите ищейку Улидима 1 раз в событии «Дуэль с ищейкой».",
+      "reward": 10,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 2006036,
+      "series_id": 2006,
+      "name": "Вершина лабиринта",
+      "description": "Впервые войдите в зону поместья на верхнем уровне базы «Даркуотер».",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
       "id": 1007001,
       "series_id": 3001,
       "name": "Кошки? Мышки?",
@@ -7902,6 +8166,30 @@
       "reward": 5,
       "hidden": false,
       "version": "3.3",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 3003059,
+      "series_id": 3003,
+      "name": "Игрок-перфекционист",
+      "description": "Исследуйте Разрушенный Банбаструм на 100%.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 3003060,
+      "series_id": 3003,
+      "name": "У стен есть...",
+      "description": "Расшифруйте страничку книжки с картинками из Разрушенного Банбаструма.",
+      "reward": 5,
+      "hidden": false,
+      "version": "3.4",
       "gacha": false,
       "missable": false,
       "impossible": false
@@ -10456,6 +10744,18 @@
       "hint": "Version given to Proxies that did not participate in the Version 2.5 Co-Op event."
     },
     {
+      "id": 4005005,
+      "series_id": 4005,
+      "name": "Звёздная коллаборация",
+      "description": "Сделайте совместное фото Зарянки и Астры Яо.",
+      "reward": 5,
+      "hidden": true,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
       "id": 4006001,
       "series_id": 4006,
       "name": "Универсальный обзор — запуск!",
@@ -10870,6 +11170,67 @@
       "description": "Выполните все заказы Кроу и Хромоножки в задании «Досье \"Вороны\"».",
       "reward": 5,
       "hidden": false,
+      "version": "3.3",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4006036,
+      "series_id": 4006,
+      "name": "До завтра, банбу-принц",
+      "description": "Соберите все недостающие странички пиксельных сказок и выполните все заказы Букафки.",
+      "reward": 20,
+      "hidden": false,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4006037,
+      "series_id": 4006,
+      "name": "Что наша жизнь? Игра!",
+      "description": "Выполните заказ «Лучшие соперники, лучшие друзья».",
+      "reward": 5,
+      "hidden": true,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4006038,
+      "series_id": 4006,
+      "name": "Пошёл дождь, и не только с неба",
+      "description": "Выполните заказ «Надеюсь, пойдёт дождь».",
+      "reward": 5,
+      "hidden": true,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4006039,
+      "series_id": 4006,
+      "name": "Котик, ты чей?",
+      "description": "Встретьте загадочного котика во дворике на цокольном этаже Эмбер-холла.",
+      "reward": 5,
+      "hidden": true,
+      "version": "3.4",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4006040,
+      "series_id": 4006,
+      "name": "Из семечка распустился цветок",
+      "description": "Исследуйте статую в тайной комнате на вершине башни.",
+      "reward": 5,
+      "hidden": true,
+      "version": "3.4",
       "gacha": false,
       "missable": false,
       "impossible": false
