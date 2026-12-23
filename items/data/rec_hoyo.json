@@ -802,6 +802,18 @@
   "CriticalChance",
   "CriticalDamage"
  ],
+ "hkrpg:1514": [
+  "Attack%",
+  "Speed",
+  "CriticalChance",
+  "CriticalDamage"
+ ],
+ "hkrpg:1515": [
+  "Attack%",
+  "Speed",
+  "CriticalChance",
+  "CriticalDamage"
+ ],
  "hkrpg:8001": [
   "Attack%",
   "Speed",

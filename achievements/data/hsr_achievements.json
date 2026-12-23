@@ -4,10 +4,10 @@
   "game_title": "Honkai: Star Rail",
   "lang": "ru",
   "source": "stardb.gg",
-  "generated_at": "2026-11-11T11:01:35Z",
+  "generated_at": "2026-12-23T10:07:25Z",
   "currency": "stellar_jade",
-  "total": 1993,
-  "total_reward": 11430,
+  "total": 2024,
+  "total_reward": 11660,
   "series": [
     {
       "id": 1,
@@ -17,12 +17,12 @@
     {
       "id": 3,
       "name": "Путь, ведущий к звёздам",
-      "count": 204
+      "count": 217
     },
     {
       "id": 7,
       "name": "Жажда битвы",
-      "count": 353
+      "count": 357
     },
     {
       "id": 2,
@@ -47,12 +47,12 @@
     {
       "id": 5,
       "name": "Наши воспоминания",
-      "count": 739
+      "count": 744
     },
     {
       "id": 4,
       "name": "Постичь непостижимое",
-      "count": 394
+      "count": 403
     }
   ],
   "achievements": [
@@ -2996,6 +2996,162 @@
       "reward": 10,
       "hidden": false,
       "version": "4.7",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035801,
+      "series_id": 3,
+      "name": "Другая половина тьмы",
+      "description": "Разве можно обрести свободу, если от собственной тени не сбежать?\\n※ Узрите предначертанное будущее с помощью «Видения Завершённости», данного чёрным котом.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035802,
+      "series_id": 3,
+      "name": "Мечта фламинго",
+      "description": "Накормите досыта одну пташку.\\n※ Заберите первую бобину киноплёнки на содержание.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035803,
+      "series_id": 3,
+      "name": "И вот опять дежавю",
+      "description": "Приручите неистовый сон.\\n※ Вырвитесь из воссозданного киноплёнкой пространства воспоминаний.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035804,
+      "series_id": 3,
+      "name": "О капитан! Мой капитан!",
+      "description": "Капитан, а ещё и легенда.\\n※ Выслушайте рассказ другого Михаила.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035805,
+      "series_id": 3,
+      "name": "Близкие контакты третьей степени",
+      "description": "До начала путешествия и после окончания фильма...\\n※ Узрите, как распахнутся врата в иной мир.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035806,
+      "series_id": 3,
+      "name": "Призрак в доспехах",
+      "description": "Многоножка не коченеет даже после смерти.\\n※ Столкнитесь с остаточными данными сознания Яполи.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035807,
+      "series_id": 3,
+      "name": "Подобный цветку юный тиран",
+      "description": "Мы рано или поздно состаримся, но кто-то навсегда останется вечно молодым.\\n※ Узнайте от Кафки о прошлом Опала.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035808,
+      "series_id": 3,
+      "name": "Нападение одноголовой акулы",
+      "description": "Таких банбу вообще не бывает.\\n※ Спасите Акулабу из окружения эфемеров.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035809,
+      "series_id": 3,
+      "name": "Подтверждение сотрудничества с агентом",
+      "description": "В море людей есть лишь ты и я.\\n※ Найдите потерявшуюся Эллен.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035810,
+      "series_id": 3,
+      "name": "Кастинг на сцене",
+      "description": "У моего ребёнка есть шанс стать звездой?\\n※ Расстройте план Искры по взращиванию нечисти.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035811,
+      "series_id": 3,
+      "name": "Отложенный выпускной",
+      "description": "Сила желания, закали меня!\\n※ Не позвольте Доктору Мехабоссу стать великой нечистью.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035812,
+      "series_id": 3,
+      "name": "Всё, что меня не кусает, делает сильнее",
+      "description": "Прислушайтесь к желаниям и достучитесь до сердца.\\n※ Усмирите буйство гигантского Акулабу.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4035813,
+      "series_id": 3,
+      "name": "Весёлый небесный хор",
+      "description": "Гармония за пределами моря звёзд.\\n※ Весело проведите время с друзьями в караоке.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
       "gacha": false,
       "missable": false,
       "impossible": false
@@ -7603,6 +7759,54 @@
       "reward": 5,
       "hidden": false,
       "version": "4.7",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4075801,
+      "series_id": 7,
+      "name": "Беспощадная охота",
+      "description": "Сделайте так, чтобы Акулабу нанёс последний удар по противнику со статусом Травля в одном бою.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4075802,
+      "series_id": 7,
+      "name": "Тук-тук",
+      "description": "Сделайте так, чтобы Эллен и Астра Яо каждая активировали Нулевую связь минимум 1 раз с помощью сверхспособности в одном бою.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4075803,
+      "series_id": 7,
+      "name": "Битва за микрофон",
+      "description": "Сделайте так, чтобы выступление персонажа Астра Яо прервалось другой песней в одном бою.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4075804,
+      "series_id": 7,
+      "name": "Триоль",
+      "description": "Сделайте так, чтобы Синкопа персонажа Астра Яо достигла максимального значения в одном бою.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
       "gacha": false,
       "missable": false,
       "impossible": false
@@ -21019,6 +21223,66 @@
       "impossible": false
     },
     {
+      "id": 4055801,
+      "series_id": 5,
+      "name": "Огромный банбу",
+      "description": "Повысьте звёздность банбу в общей сложности 30 раз за один бой в событии «Симфония утопии \"Эн-не\"!».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4055802,
+      "series_id": 5,
+      "name": "Истинный непревзойдённый банбу",
+      "description": "Победите в общей сложности 20 противников с помощью тактического банбу в событии «Симфония утопии \"Эн-не\"!».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4055803,
+      "series_id": 5,
+      "name": "Энергетическая компания банбу",
+      "description": "Победите в битве события «Симфония утопии \"Эн-не\"!», сохранив не менее 999 ед. электроэнергии.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4055804,
+      "series_id": 5,
+      "name": "12 солдат-банбу",
+      "description": "Разместите на поле одновременно 12 разных банбу в бесконечном режиме события «Симфония утопии \"Эн-не\"!».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4055805,
+      "series_id": 5,
+      "name": "100% участие в боях",
+      "description": "Завершите все забавные истории базы в пузырях в главном меню в событии «Симфония утопии \"Эн-не\"!».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
       "id": 4040201,
       "series_id": 4,
       "name": "Пока свет не заберёт нас",
@@ -25998,6 +26262,114 @@
       "reward": 5,
       "hidden": false,
       "version": "4.7",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045801,
+      "series_id": 4,
+      "name": "Воспоминания об акуле",
+      "description": "Лучше меня метать мешочки с песком не умеет никто.\\n※ Одолейте Акулабу в испытании «Опасный штурм».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045802,
+      "series_id": 4,
+      "name": "Проницательный глаз",
+      "description": "Сказали, что это ты, значит, это ты. Даже если нет - всё равно ты.\\n※ Завершите игровой режим «Поиски псевдочеловека».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045803,
+      "series_id": 4,
+      "name": "Аномалия: Кредо",
+      "description": "Понаблюдайте, как кто-то декламирует кредо Освоения.\\n※ Найдите запертую Март 7 в Центре контроля аномалий.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045804,
+      "series_id": 4,
+      "name": "С фан-творчеством пока закончено",
+      "description": "Порождает ли разрушенный мир всё более разрушенные творения - покажет лишь время.\\n※ Завершите в каждом игровом автомате «Кролик звёздного пути» минимум одну цель.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045805,
+      "series_id": 4,
+      "name": "О дивный старый мир",
+      "description": "Привет, новичок! Скажи, а «люди» - это что за создания такие?\\n※ Соберите всю коллекцию «Записок о плавающем жире» и получите аватар в награду.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045806,
+      "series_id": 4,
+      "name": "Мир, что жир, а тысячи звёзд - ряска",
+      "description": "Каждую эпоху называют и лучшей и худшей из времён.\\n※ Соберите полную коллекцию «Записок о плавающем жире» в Звездограде.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045807,
+      "series_id": 4,
+      "name": "Симулятор жизни шерстяки: Вымогательство",
+      "description": "Теперь я наконец понимаю, почему предыдущий главред махнула на всё рукой.\\n※ Взаимодействуйте со всеми играющими в прятки шерстяками.",
+      "reward": 10,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045809,
+      "series_id": 4,
+      "name": "Я вижу рентгеновские лучи",
+      "description": "Увидьте несуществующую вещь в игровом режиме «Не Двухмерный прыжок».",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
+      "gacha": false,
+      "missable": false,
+      "impossible": false
+    },
+    {
+      "id": 4045810,
+      "series_id": 4,
+      "name": "Юность прошла не зря!",
+      "description": "Найдите сундук с сокровищами, скрытый за кнопкой ускорения.",
+      "reward": 5,
+      "hidden": false,
+      "version": "4.8",
       "gacha": false,
       "missable": false,
       "impossible": false
